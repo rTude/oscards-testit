@@ -1,5 +1,4 @@
-# E2E-testit suoritetaan sekä pull requesteissa että jokaisessa pushissa,
-# mukaan lukien merge-commitit testihaaraan.
+# E2E-testit suoritetaan testihaaraan mergetessä.
 name: E2E-testit
 
 on:

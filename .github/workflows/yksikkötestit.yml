@@ -1,5 +1,4 @@
-# Yksikkötestit suoritetaan sekä pull requesteissa että jokaisessa pushissa,
-# mukaan lukien merge-commitit testihaaraan.
+# Yksikkötestit suoritetaan testihaaraan mergetessä.
 name: Yksikkötestit
 
 on:
